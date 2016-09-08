@@ -1,1 +1,1 @@
-Welcome to the vars wiki!
+# 目次
