@@ -18,5 +18,6 @@
 | ルートパス | 元ファイルパス                              | 備考   |
 |:----------|:---------------------------------|:------|
 | / | ./routes/index | インデックス |
-| /login | ./routes/login | ログイン |
-| /logout | ./routes/logout | ログアウト |
+| /login  | ./routes/login   | ログイン |
+| /logout | ./routes/logout  | ログアウト |
+| /account| ./routes/account | アカウント設定画面 |
