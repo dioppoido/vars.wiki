@@ -18,16 +18,20 @@ $ npm install
 
 var express = require('express');  
 var router = express.Router();  
-var validator = require('validator');  
+var validator = require('validator');  //validatorモジュール宣言
 
 /* GET home page. */  
 router.get('/', function(req, res, next) {  
     var testtext='&lt;h1&gt;テストテキストです！&lt;&#x2F;h1&gt;'  
-    var sanitext=validator.escape(testtext);  
+    var sanitext=validator.escape(testtext);                 //エスケープ処理
     console.log(sanitext);  
     res.send(sanitext);  
 
 });  
 
 module.exports = router;
+
+```ruby:qiita.rb
+puts 'The best way to log and share programmers knowledge.'
+```
 
