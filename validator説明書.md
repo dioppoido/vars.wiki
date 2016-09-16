@@ -7,15 +7,16 @@
 # 導入方法
 package.jsonが入っているディレクトリでインストールします（現在では/vars/web/vars-server内）
 
-`
-$ cd /vars/web/vars-server
+```
+$ cd /vars/web/vars-server    
 $ npm install
-`
+```
 
 ***
 
 #コード例
 
+```
 var express = require('express');  
 var router = express.Router();  
 var validator = require('validator');  //validatorモジュール宣言
@@ -30,8 +31,10 @@ router.get('/', function(req, res, next) {
 });  
 
 module.exports = router;
-
-```ruby:qiita.rb
-puts 'The best way to log and share programmers knowledge.'
 ```
+
+***
+#リンク
+
+[npm validator](https://www.npmjs.com/package/validator)
 
