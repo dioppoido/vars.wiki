@@ -20,4 +20,5 @@
 | / | ./routes/index | インデックス |
 | /login  | ./routes/login   | ログイン |
 | /logout | ./routes/logout  | ログアウト |
-| /account| ./routes/account | アカウント設定画面 |
+| /account| ./routes/account | アカウント設定画面 |/confirmation
+| /confirmation| ./routes/confirmation | 確認画面 |
