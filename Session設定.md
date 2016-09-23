@@ -17,8 +17,9 @@
 # sessionルートパス
 | ルートパス | 元ファイルパス                              | 備考   |
 |:----------|:---------------------------------|:------|
-| / | ./routes/index | インデックス |
-| /login  | ./routes/login   | ログイン |
+| / | ./routes/index | トップページ画面 |
+| /login  | ./routes/login   | ログイン画面 |
+| /login  | ./routes/firstlogin   | 初回ログイン画面 |
 | /logout | ./routes/logout  | ログアウト |
-| /account| ./routes/account | アカウント設定画面 |/confirmation
+| /account| ./routes/account | アカウント設定画面 |
 | /confirmation| ./routes/confirmation | 確認画面 |
