@@ -19,7 +19,7 @@
 |:----------|:---------------------------------|:------|
 | / | ./routes/index | トップページ画面 |
 | /login  | ./routes/login   | ログイン画面 |
-| /login  | ./routes/firstlogin   | 初回ログイン画面 |
+| /firstlogin  | ./routes/firstlogin   | 初回ログイン画面 |
 | /logout | ./routes/logout  | ログアウト |
 | /account| ./routes/account | アカウント設定画面 |
 | /confirmation| ./routes/confirmation | 確認画面 |
