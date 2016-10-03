@@ -23,3 +23,6 @@
 | /logout | ./routes/logout  | ログアウト |
 | /account| ./routes/account | アカウント設定画面 |
 | /confirmation| ./routes/confirmation | 確認画面 |
+| /eventcreate| ./routes/eventcreate | イベント作成画面 |
+| /eventlist| ./routes/eventlist | イベント確認画面 |
+
