@@ -24,5 +24,11 @@
 | /account| ./routes/account | アカウント設定画面 |
 | /confirmation| ./routes/confirmation | 確認画面 |
 | /eventcreate| ./routes/eventcreate | イベント作成画面 |
-| /eventlist| ./routes/eventlist | イベント確認画面 |
+| /eventlist| ./routes/eventlist | イベント一覧画面 |
+| /eventtop| ./routes/eventtop | イベントトップ画面 |
+| /teamcreate| ./routes/teamcreate | チーム作成画面 |
+| /teamlist| ./routes/teamlist | チーム一覧画面 |
+| /eventadmin| ./routes/eventadmin | イベント管理画面 |
+| /vote| ./routes/vote | 投票画面 |
+| /voteresult| ./routes/voteresult | 投票結果画面 |
 
